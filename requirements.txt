@@ -1,0 +1,9 @@
+streamlit
+kafka-python
+faker
+redis
+websockets
+joblib
+scikit-learn
+psycopg2-binary
+websocket-client
